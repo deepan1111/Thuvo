@@ -1,21 +1,48 @@
-import { useSeen } from './useSeen.js';
-import { STEPS } from '../data/site.js';
 
-/** Five real steps, in order, numbered with Tamil numerals. Each numeral settles like a dot placed in a kolam. */
+import { useSeen } from './useSeen.js';
+
+const STEPS = [
+  {
+    numeral: '01',
+    title: 'Tell us what you need',
+    text: 'Tell us about your business and what you want to automate.',
+  },
+  {
+    numeral: '02',
+    title: 'We set it up',
+    text: 'We configure your WhatsApp chatbot, messages and workflows.',
+  },
+  {
+    numeral: '03',
+    title: 'Go live',
+    text: 'We test the automation, guide your team and launch it.',
+  },
+];
+
 export default function Process() {
   const [ref, seen] = useSeen(0.25);
+
   return (
     <section className="process">
       <div className="section-head">
-        <h2>How we work</h2>
-        <p>Five steps from your first message to a live automation, and beyond.</p>
+        <h2>How it works</h2>
+        <p>
+          Three simple steps to automate your business
+          conversations.
+        </p>
       </div>
-      <ol className={seen ? 'steps is-seen' : 'steps'} ref={ref}>
+
+      <ol
+        className={seen ? 'steps is-seen' : 'steps'}
+        ref={ref}
+      >
         {STEPS.map((step, i) => (
           <li key={step.title} style={{ '--n': i }}>
-            <span className="numeral" lang="ta" aria-hidden="true">{step.numeral}</span>
+            <span className="numeral" aria-hidden="true">
+              {step.numeral}
+            </span>
+
             <h3>{step.title}</h3>
-            <p className="step-tamil" lang="ta">{step.tamil}</p>
             <p>{step.text}</p>
           </li>
         ))}

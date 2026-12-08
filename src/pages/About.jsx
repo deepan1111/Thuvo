@@ -1,5 +1,5 @@
 import { DrawnKolam, KolamField } from '../components/Kolam.jsx';
-import { Invitation, PageHead, Verse } from '../components/Architecture.jsx';
+import { Invitation, PageHead } from '../components/Architecture.jsx';
 import { useSeen } from '../components/useSeen.js';
 import { KURALS } from '../data/site.js';
 
@@ -72,7 +72,7 @@ export default function About() {
         </div>
       </section>
 
-      <Verse kural={KURALS.messenger} note="From the chapter on envoys, whose Tamil title is தூது." />
+      {/* <Verse kural={KURALS.messenger} note="From the chapter on envoys, whose Tamil title is தூது." /> */}
       <Invitation />
     </>
   );

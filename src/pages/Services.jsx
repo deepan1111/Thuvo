@@ -1,15 +1,34 @@
 import { Kolam } from '../components/Kolam.jsx';
-import { Invitation, PageHead, Verse } from '../components/Architecture.jsx';
+import { Invitation, PageHead } from '../components/Architecture.jsx';
+import { useSeen } from '../components/useSeen.js';
+
 import Process from '../components/Process.jsx';
-import { KURALS, SERVICES } from '../data/site.js';
+const SERVICES = [
+  { title: 'WhatsApp Business API setup', tamil: 'தொடக்க அமைப்பு', text: 'Onboarding and configuration of your business account and profile.' },
+  { title: 'Chatbot development', tamil: 'சாட்பாட் உருவாக்கம்', text: 'Welcome messages, FAQs and basic automated conversation flows.' },
+  { title: 'Lead capture and management', tamil: 'வாடிக்கையாளர் பதிவு', text: 'Customer enquiries and details collected and organised.' },
+  { title: 'Follow-up automation', tamil: 'தொடர் நினைவூட்டல்', text: 'Automated follow-ups for enquiries, within platform capabilities and WhatsApp rules.' },
+  { title: 'Maintenance and support', tamil: 'பராமரிப்பு', text: 'Monitoring, troubleshooting and minor updates to the automations we build.' },
+];
+
+const PROCESS = [
+  { numeral: '௧', title: 'Understand', tamil: 'புரிதல்', text: 'Your business, needs and budget.' },
+  { numeral: '௨', title: 'Recommend', tamil: 'பரிந்துரை', text: 'We compare suitable platforms and recommend one.' },
+  { numeral: '௩', title: 'Implement', tamil: 'செயல்படுத்தல்', text: 'We configure the platform and build the agreed automations.' },
+  { numeral: '௪', title: 'Launch and support', tamil: 'துவக்கமும் துணையும்', text: 'We test, go live and provide the agreed support.' },
+];
+
+const FEES = [
+  { title: 'One-time implementation fee', text: 'For setup and the agreed automation work.' },
+  { title: 'Monthly service fee', text: 'For the agreed maintenance and support.' },
+];
 
 export default function Services() {
+  const [stepsRef, stepsSeen] = useSeen(0.25);
+
   return (
     <>
-      <PageHead title="What we do" tamil="சேவைகள்">
-        WhatsApp automation set up around your business process. The exact workflow is agreed with you before setup.
-      </PageHead>
-
+   
       <section className="open">
         <div className="niches">
           {SERVICES.map((s, i) => (
@@ -17,17 +36,15 @@ export default function Services() {
               <Kolam size={44} />
               <p className="niche-tamil" lang="ta">{s.tamil}</p>
               <h2>{s.title}</h2>
-              <ul>
-                {s.points.map((point) => <li key={point}>{point}</li>)}
-              </ul>
+              <p>{s.text}</p>
             </article>
           ))}
         </div>
-        <p className="support-note"><strong>Ongoing support.</strong> WhatsApp account help, automation maintenance, campaign management, performance summaries and workflow improvements are available according to the package you choose.</p>
       </section>
 
-      <Process />
-      <Verse kural={KURALS.trust} note="Choose the right hands for the work, then let them carry it." />
+     <Process/>
+      
+
       <Invitation />
     </>
   );

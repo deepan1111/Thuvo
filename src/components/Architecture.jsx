@@ -1,7 +1,6 @@
 import { KolamField } from './Kolam.jsx';
 import { useSeen } from './useSeen.js';
 import { HELLO_MESSAGE, whatsappLink } from '../data/site.js';
-
 /** The small circled arrow used inside buttons. */
 export function ArrowDot() {
   return (
@@ -14,26 +13,7 @@ export function ArrowDot() {
 }
 
 /** A Thirukkural couplet. Each line is written out from left to right, as if being recited. */
-export function Verse({ kural, note }) {
-  const [ref, seen] = useSeen(0.4);
-  return (
-    <section className={seen ? 'panel plum verse is-seen' : 'panel plum verse'} ref={ref}>
-      <KolamField seed={kural.number} count={2} />
-      <figure>
-        <blockquote lang="ta">
-          {kural.lines.map((line, i) => (
-            <span key={line} style={{ '--line': i }}>{line}</span>
-          ))}
-        </blockquote>
-        <figcaption>
-          <p className="meaning">{kural.meaning}</p>
-          {note && <p className="note">{note}</p>}
-          <cite>Thirukkural {kural.number}</cite>
-        </figcaption>
-      </figure>
-    </section>
-  );
-}
+
 
 export function PageHead({ title, tamil, children }) {
   return (

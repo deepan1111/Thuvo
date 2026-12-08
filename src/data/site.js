@@ -18,9 +18,8 @@ export const HELLO_MESSAGE = 'Vanakkam Thuvo, I would like to know about WhatsAp
 // Tamil wording: please have a native Tamil-speaking business owner check it.
 export const NAV = [
   { path: '/', label: 'Home', tamil: 'முகப்பு' },
-  { path: '/about', label: 'About', tamil: 'எங்களைப் பற்றி' },
   { path: '/services', label: 'Services', tamil: 'சேவைகள்' },
-  { path: '/pricing', label: 'Pricing', tamil: 'கட்டணம்' },
+   { path: '/about', label: 'About', tamil: 'எங்களைப் பற்றி' },
   { path: '/contact', label: 'Contact', tamil: 'தொடர்பு' },
 ];
 

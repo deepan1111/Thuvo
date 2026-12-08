@@ -1,5 +1,5 @@
 import { KolamField } from '../components/Kolam.jsx';
-import { PageHead, Verse } from '../components/Architecture.jsx';
+import { PageHead } from '../components/Architecture.jsx';
 import ContactForm from '../components/ContactForm.jsx';
 import { SocialLinks } from '../components/Layout.jsx';
 import { KURALS } from '../data/site.js';
@@ -7,9 +7,9 @@ import { KURALS } from '../data/site.js';
 export default function Contact() {
   return (
     <>
-      <PageHead title="Contact us" tamil="தொடர்பு">
+      {/* <PageHead title="Contact us" tamil="தொடர்பு">
         Tell us about your business. Send your message on WhatsApp or by email.
-      </PageHead>
+      </PageHead> */}
 
       <section className="open contact-grid">
         <div className="card form-card">
@@ -23,7 +23,7 @@ export default function Contact() {
         </aside>
       </section>
 
-      <Verse kural={KURALS.words} note="Kind words are the first thing we write into a reply." />
+      {/* <Verse kural={KURALS.words} note="Kind words are the first thing we write into a reply." /> */}
     </>
   );
 }
