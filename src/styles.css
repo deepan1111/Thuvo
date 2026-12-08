@@ -820,6 +820,52 @@ tbody td:last-child { border-radius: 0 18px 18px 0; }
   .chat-replay { display: none; }
 }
 
+/* Services: center the final two cards */
+.niches {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.niches > .niche {
+  grid-column: span 2;
+}
+
+.niches > .niche:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.niches > .niche:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .niches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .niches > .niche {
+    grid-column: auto;
+  }
+
+  .niches > .niche:nth-child(5) {
+    grid-column: 1 / -1;
+    width: calc(50% - 8px);
+    justify-self: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+  .niches {
+    grid-template-columns: 1fr;
+  }
+
+  .niches > .niche:nth-child(5) {
+    grid-column: auto;
+    width: 100%;
+  }
+}
+
 @media (max-width: 900px) {
   #site-nav {
     position: absolute;

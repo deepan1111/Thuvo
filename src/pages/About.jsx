@@ -13,7 +13,7 @@ const PROMISES = [
   { title: 'Your accounts stay yours', text: 'Your WhatsApp Business assets and platform account should be in your name. We receive only the access the work needs.' },
   { title: 'Costs are shown separately', text: 'Our fee, the platform subscription and message charges are listed apart, so you know who is paid for what.' },
   { title: 'Scope is agreed first', text: 'We confirm the workflow, plan and price in writing before setup begins.' },
-  { title: 'Messages go to willing people', text: 'Marketing messages are sent only to customers who have opted in, following WhatsApp and Meta policies.' },
+  // { title: 'Messages go to willing people', text: 'Marketing messages are sent only to customers who have opted in, following WhatsApp and Meta policies.' },
 ];
 
 export default function About() {
