@@ -210,6 +210,9 @@ export function Footer() {
           Thuvo is an independent service provider.
           WhatsApp is a trademark of its owner, Meta.
         </p>
+        <p className="footer-founder">
+  Founded by Deepan
+</p>
       </div>
     </footer>
   );

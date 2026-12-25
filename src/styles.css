@@ -1006,7 +1006,11 @@ tbody td:last-child { border-radius: 0 18px 18px 0; }
     font-size: 0.62rem;
   }
 }
-
+.footer-founder {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  margin-top: 12px;
+}
 
 @media (max-width: 900px) {
   #site-nav {
