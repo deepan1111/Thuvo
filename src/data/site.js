@@ -1,8 +1,8 @@
 // Edit your contact details here.
 export const CONTACT = {
-  phoneDisplay: '+91 74184 81305',
-  phoneHref: 'tel:+917418481305',
-  whatsapp: '917418481305',
+  phoneDisplay: '+91 74182 51305',
+  phoneHref: 'tel:+917418251305',
+  whatsapp: '917418251305',
   email: 'hello@thuvo.in',
   instagramHandle: 'thuvo.in',
   instagramUrl: 'https://www.instagram.com/thuvo.in/',
